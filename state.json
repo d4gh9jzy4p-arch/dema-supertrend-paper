@@ -4,20 +4,20 @@
  "symbols": {
   "BTCUSDT": {
    "position": null,
-   "last_time": 1795984200000,
-   "last_close": 60235.57
+   "last_time": 1795985100000,
+   "last_close": 60239.98
   },
   "DOGEUSDT": {
    "position": null,
-   "last_time": 1795984200000,
-   "last_close": 0.05779
+   "last_time": 1795985100000,
+   "last_close": 0.05783
   }
  },
  "day": "2026-11-29",
  "day_start_equity": 70.79185976847648,
  "halted": true,
  "halt_count": 6,
- "last_run": 1795985121925,
+ "last_run": 1795986032151,
  "started": 1793947523825,
  "skip_count": 17
 }
