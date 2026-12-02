@@ -11,8 +11,8 @@
     "qty": 0.001441777655568521,
     "risk": 1.2974121237611977
    },
-   "last_time": 1796199300000,
-   "last_close": 60315.03
+   "last_time": 1796200200000,
+   "last_close": 60215.9
   },
   "DOGEUSDT": {
    "position": {
@@ -23,15 +23,15 @@
     "qty": 1233.3004727437824,
     "risk": 1.3070904253610196
    },
-   "last_time": 1796199300000,
-   "last_close": 0.05987
+   "last_time": 1796200200000,
+   "last_close": 0.05976
   }
  },
  "day": "2026-12-02",
  "day_start_equity": 65.44490200585581,
  "halted": false,
  "halt_count": 6,
- "last_run": 1796200227175,
+ "last_run": 1796201121200,
  "started": 1793947523825,
  "skip_count": 23
 }
