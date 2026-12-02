@@ -4,60 +4,60 @@
  "symbols": {
   "BTCUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 59465.99
+   "last_time": 1796235300000,
+   "last_close": 59436.54
   },
   "ETHUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 1666.93
+   "last_time": 1796235300000,
+   "last_close": 1665.34
   },
   "SOLUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 72.1
+   "last_time": 1796235300000,
+   "last_close": 71.99
   },
   "XRPUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 0.9364
+   "last_time": 1796235300000,
+   "last_close": 0.9341
   },
   "DOGEUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 0.05877
+   "last_time": 1796235300000,
+   "last_close": 0.05868
   },
   "ADAUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 0.1465
+   "last_time": 1796235300000,
+   "last_close": 0.1463
   },
   "LTCUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 42.52
+   "last_time": 1796235300000,
+   "last_close": 42.41
   },
   "LINKUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 8.956
+   "last_time": 1796235300000,
+   "last_close": 8.931
   },
   "AVAXUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 6.485
+   "last_time": 1796235300000,
+   "last_close": 6.468
   },
   "NEARUSDT": {
    "position": null,
-   "last_time": 1796234400000,
-   "last_close": 3.106
+   "last_time": 1796235300000,
+   "last_close": 3.094
   }
  },
  "day": "2026-12-02",
  "day_start_equity": 58.635422710835584,
  "halted": false,
  "halt_count": 9,
- "last_run": 1796235333276,
+ "last_run": 1796236239461,
  "started": 1793832342607,
  "skip_count": 25
 }
