@@ -24,3 +24,10 @@ time,symbol,side,reason
 2026-11-30 22:00Z,ADAUSDT,long,daily loss limit already hit today
 2026-11-30 22:00Z,DOGEUSDT,long,daily loss limit already hit today
 2026-11-30 22:00Z,NEARUSDT,long,daily loss limit already hit today
+2026-12-03 18:15Z,LINKUSDT,short,total risk cap (12%) reached
+2026-12-03 21:15Z,ADAUSDT,long,total risk cap (12%) reached
+2026-12-03 21:15Z,DOGEUSDT,long,daily loss limit already hit today
+2026-12-03 21:15Z,LINKUSDT,long,daily loss limit already hit today
+2026-12-04 03:45Z,NEARUSDT,short,daily loss limit already hit today
+2026-12-04 04:00Z,ETHUSDT,short,daily loss limit already hit today
+2026-12-04 04:00Z,SOLUSDT,short,daily loss limit already hit today
