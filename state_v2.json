@@ -11,13 +11,13 @@
     "qty": 0.0003242637677007874,
     "risk": 1.1020615014243718
    },
-   "last_time": 1796521500000,
-   "last_close": 43533.46
+   "last_time": 1796551200000,
+   "last_close": 44777.7
   },
   "ETHUSDT": {
    "position": null,
-   "last_time": 1796521500000,
-   "last_close": 1352.85
+   "last_time": 1796551200000,
+   "last_close": 1410.25
   },
   "SOLUSDT": {
    "position": {
@@ -28,8 +28,8 @@
     "qty": 0.3698263249696025,
     "risk": 1.3839523858962863
    },
-   "last_time": 1796521500000,
-   "last_close": 58.9
+   "last_time": 1796551200000,
+   "last_close": 59.59
   },
   "XRPUSDT": {
    "position": {
@@ -40,45 +40,45 @@
     "qty": 24.606994268882367,
     "risk": 1.0455707553524944
    },
-   "last_time": 1796521500000,
-   "last_close": 0.7453
+   "last_time": 1796551200000,
+   "last_close": 0.7467
   },
   "DOGEUSDT": {
    "position": null,
-   "last_time": 1796521500000,
-   "last_close": 0.04525
+   "last_time": 1796551200000,
+   "last_close": 0.04653
   },
   "ADAUSDT": {
    "position": null,
-   "last_time": 1796521500000,
-   "last_close": 0.1224
+   "last_time": 1796551200000,
+   "last_close": 0.1234
   },
   "LTCUSDT": {
    "position": null,
-   "last_time": 1796521500000,
-   "last_close": 32.59
+   "last_time": 1796551200000,
+   "last_close": 32.96
   },
   "LINKUSDT": {
    "position": null,
-   "last_time": 1796521500000,
-   "last_close": 7.389
+   "last_time": 1796551200000,
+   "last_close": 7.414
   },
   "AVAXUSDT": {
    "position": null,
-   "last_time": 1796521500000,
-   "last_close": 5.44
+   "last_time": 1796551200000,
+   "last_close": 5.497
   },
   "NEARUSDT": {
    "position": null,
-   "last_time": 1796521500000,
-   "last_close": 2.849
+   "last_time": 1796551200000,
+   "last_close": 2.867
   }
  },
- "day": "2026-12-05",
- "day_start_equity": 67.95441182080792,
+ "day": "2026-12-06",
+ "day_start_equity": 69.70418223471809,
  "halted": false,
  "halt_count": 10,
- "last_run": 1796522885771,
+ "last_run": 1796552672026,
  "started": 1793832342607,
  "skip_count": 39
 }
