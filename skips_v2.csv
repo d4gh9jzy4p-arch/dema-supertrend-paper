@@ -39,3 +39,11 @@ time,symbol,side,reason
 2026-12-05 12:00Z,XRPUSDT,short,total risk cap (12%) reached
 2026-12-05 17:15Z,AVAXUSDT,long,total risk cap (12%) reached
 2026-12-07 18:15Z,NEARUSDT,long,daily loss limit already hit today
+2026-12-08 14:45Z,XRPUSDT,short,total risk cap (12%) reached
+2026-12-08 17:45Z,SOLUSDT,long,total risk cap (12%) reached
+2026-12-08 18:00Z,AVAXUSDT,long,total risk cap (12%) reached
+2026-12-08 18:00Z,DOGEUSDT,long,daily loss limit already hit today
+2026-12-08 18:00Z,ETHUSDT,long,daily loss limit already hit today
+2026-12-08 18:00Z,LINKUSDT,long,daily loss limit already hit today
+2026-12-08 18:00Z,NEARUSDT,long,daily loss limit already hit today
+2026-12-08 18:00Z,XRPUSDT,long,daily loss limit already hit today
