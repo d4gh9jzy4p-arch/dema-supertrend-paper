@@ -11,8 +11,8 @@
     "qty": 0.00030077345279643614,
     "risk": 0.911106419325874
    },
-   "last_time": 1796832000000,
-   "last_close": 50794.9
+   "last_time": 1796882400000,
+   "last_close": 48477.46
   },
   "ETHUSDT": {
    "position": {
@@ -23,13 +23,13 @@
     "qty": 0.0072891779956853996,
     "risk": 0.8965550859780639
    },
-   "last_time": 1796832000000,
-   "last_close": 1504.65
+   "last_time": 1796882400000,
+   "last_close": 1481.61
   },
   "SOLUSDT": {
    "position": null,
-   "last_time": 1796832000000,
-   "last_close": 61.89
+   "last_time": 1796882400000,
+   "last_close": 60.64
   },
   "XRPUSDT": {
    "position": {
@@ -40,13 +40,13 @@
     "qty": 13.45199420851851,
     "risk": 0.9111064193258741
    },
-   "last_time": 1796832000000,
-   "last_close": 0.8092
+   "last_time": 1796882400000,
+   "last_close": 0.8132
   },
   "DOGEUSDT": {
    "position": null,
-   "last_time": 1796832000000,
-   "last_close": 0.04911
+   "last_time": 1796882400000,
+   "last_close": 0.04896
   },
   "ADAUSDT": {
    "position": {
@@ -57,18 +57,18 @@
     "qty": 115.27280471304209,
     "risk": 0.9111064193258741
    },
-   "last_time": 1796832000000,
-   "last_close": 0.1304
+   "last_time": 1796882400000,
+   "last_close": 0.1312
   },
   "LTCUSDT": {
    "position": null,
-   "last_time": 1796832000000,
-   "last_close": 35.8
+   "last_time": 1796882400000,
+   "last_close": 36.21
   },
   "LINKUSDT": {
    "position": null,
-   "last_time": 1796832000000,
-   "last_close": 7.456
+   "last_time": 1796882400000,
+   "last_close": 7.483
   },
   "AVAXUSDT": {
    "position": {
@@ -79,8 +79,8 @@
     "qty": 2.511182672962849,
     "risk": 0.9111064193258741
    },
-   "last_time": 1796832000000,
-   "last_close": 5.823
+   "last_time": 1796882400000,
+   "last_close": 5.772
   },
   "NEARUSDT": {
    "position": {
@@ -91,15 +91,15 @@
     "qty": 1.7170396681414672,
     "risk": 0.893181826087393
    },
-   "last_time": 1796832000000,
-   "last_close": 2.816
+   "last_time": 1796882400000,
+   "last_close": 2.823
   }
  },
- "day": "2026-12-09",
- "day_start_equity": 90.51394027520901,
+ "day": "2026-12-10",
+ "day_start_equity": 90.83449400539027,
  "halted": false,
  "halt_count": 0,
- "last_run": 1796843852539,
+ "last_run": 1796891421690,
  "started": 1793939456925,
  "skip_count": 11
 }
