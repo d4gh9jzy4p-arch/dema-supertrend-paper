@@ -1,37 +1,30 @@
 {
- "equity": 74.6725679353938,
+ "equity": 72.74503178043109,
  "start_equity": 100.0,
  "symbols": {
   "BTCUSDT": {
    "position": {
     "side": "short",
-    "entry_time": 1796865300000,
-    "entry_price": 49530.39,
-    "stop": 50555.459517299336,
-    "qty": 0.0011848935383312064,
-    "risk": 1.5110759383168664
+    "entry_time": 1796915700000,
+    "entry_price": 47596.43,
+    "stop": 48774.260669399875,
+    "qty": 0.001025475278321212,
+    "risk": 1.4549006356086216
    },
-   "last_time": 1796890500000,
-   "last_close": 48280.35
+   "last_time": 1796952600000,
+   "last_close": 47192.7
   },
   "DOGEUSDT": {
-   "position": {
-    "side": "long",
-    "entry_time": 1796885100000,
-    "entry_price": 0.04908,
-    "stop": 0.04824909885856808,
-    "qty": 1390.2607962706531,
-    "risk": 1.4934513587078762
-   },
-   "last_time": 1796890500000,
-   "last_close": 0.04862
+   "position": null,
+   "last_time": 1796952600000,
+   "last_close": 0.04742
   }
  },
  "day": "2026-12-10",
  "day_start_equity": 76.03503044803558,
  "halted": false,
  "halt_count": 7,
- "last_run": 1796891405272,
+ "last_run": 1796954213248,
  "started": 1793947523825,
  "skip_count": 29
 }
