@@ -11,8 +11,8 @@
     "qty": 0.0008479928391126883,
     "risk": 1.224424825239049
    },
-   "last_time": 1797604200000,
-   "last_close": 45072.39
+   "last_time": 1797621300000,
+   "last_close": 45777.32
   },
   "ETHUSDT": {
    "position": {
@@ -23,18 +23,18 @@
     "qty": 0.023959415810143984,
     "risk": 1.224424825239049
    },
-   "last_time": 1797604200000,
-   "last_close": 1468.53
+   "last_time": 1797621300000,
+   "last_close": 1499.51
   },
   "SOLUSDT": {
    "position": null,
-   "last_time": 1797604200000,
-   "last_close": 55.95
+   "last_time": 1797621300000,
+   "last_close": 57.8
   },
   "XRPUSDT": {
    "position": null,
-   "last_time": 1797604200000,
-   "last_close": 0.7619
+   "last_time": 1797621300000,
+   "last_close": 0.7722
   },
   "DOGEUSDT": {
    "position": {
@@ -45,23 +45,23 @@
     "qty": 909.9447400883288,
     "risk": 1.224424825239049
    },
-   "last_time": 1797604200000,
-   "last_close": 0.04645
+   "last_time": 1797621300000,
+   "last_close": 0.04763
   },
   "ADAUSDT": {
    "position": null,
-   "last_time": 1797604200000,
-   "last_close": 0.1275
+   "last_time": 1797621300000,
+   "last_close": 0.1301
   },
   "LTCUSDT": {
    "position": null,
-   "last_time": 1797604200000,
-   "last_close": 40.97
+   "last_time": 1797621300000,
+   "last_close": 41.44
   },
   "LINKUSDT": {
    "position": null,
-   "last_time": 1797604200000,
-   "last_close": 7.676
+   "last_time": 1797621300000,
+   "last_close": 7.763
   },
   "AVAXUSDT": {
    "position": {
@@ -72,8 +72,8 @@
     "qty": 7.677128196793968,
     "risk": 1.224424825239049
    },
-   "last_time": 1797604200000,
-   "last_close": 5.959
+   "last_time": 1797621300000,
+   "last_close": 6.01
   },
   "NEARUSDT": {
    "position": {
@@ -84,15 +84,15 @@
     "qty": 17.4716708473268,
     "risk": 1.2189764606618863
    },
-   "last_time": 1797604200000,
-   "last_close": 2.275
+   "last_time": 1797621300000,
+   "last_close": 2.34
   }
  },
  "day": "2026-12-18",
  "day_start_equity": 62.71793278480767,
  "halted": false,
  "halt_count": 13,
- "last_run": 1797605184264,
+ "last_run": 1797622426077,
  "started": 1793832342607,
  "skip_count": 59
 }
