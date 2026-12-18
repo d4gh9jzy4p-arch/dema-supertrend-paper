@@ -56,3 +56,5 @@ time,symbol,side,reason
 2026-12-15 23:15Z,SOLUSDT,short,daily loss limit already hit today
 2026-12-17 15:00Z,ADAUSDT,long,total risk cap (12%) reached
 2026-12-17 16:30Z,LTCUSDT,long,total risk cap (12%) reached
+2026-12-18 14:30Z,LINKUSDT,long,total risk cap (12%) reached
+2026-12-18 14:30Z,SOLUSDT,long,total risk cap (12%) reached
