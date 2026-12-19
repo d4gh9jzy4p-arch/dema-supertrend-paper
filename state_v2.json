@@ -1,91 +1,63 @@
 {
- "equity": 62.91115374431182,
+ "equity": 69.28104279218107,
  "start_equity": 100.0,
  "symbols": {
   "BTCUSDT": {
-   "position": {
-    "side": "long",
-    "entry_time": 1797604200000,
-    "entry_price": 45072.39,
-    "stop": 43850.78855380019,
-    "qty": 0.0008479928391126883,
-    "risk": 1.224424825239049
-   },
-   "last_time": 1797687900000,
-   "last_close": 47299.1
+   "position": null,
+   "last_time": 1797703200000,
+   "last_close": 46737.87
   },
   "ETHUSDT": {
-   "position": {
-    "side": "long",
-    "entry_time": 1797604200000,
-    "entry_price": 1468.53,
-    "stop": 1424.6588536137217,
-    "qty": 0.023959415810143984,
-    "risk": 1.224424825239049
-   },
-   "last_time": 1797687900000,
-   "last_close": 1563.13
+   "position": null,
+   "last_time": 1797703200000,
+   "last_close": 1537.95
   },
   "SOLUSDT": {
    "position": null,
-   "last_time": 1797687900000,
-   "last_close": 60.29
+   "last_time": 1797703200000,
+   "last_close": 59.54
   },
   "XRPUSDT": {
    "position": null,
-   "last_time": 1797687900000,
-   "last_close": 0.7945
+   "last_time": 1797703200000,
+   "last_close": 0.7861
   },
   "DOGEUSDT": {
-   "position": {
-    "side": "long",
-    "entry_time": 1797604200000,
-    "entry_price": 0.04645,
-    "stop": 0.045333856142367464,
-    "qty": 909.9447400883288,
-    "risk": 1.224424825239049
-   },
-   "last_time": 1797687900000,
-   "last_close": 0.0501
+   "position": null,
+   "last_time": 1797703200000,
+   "last_close": 0.04939
   },
   "ADAUSDT": {
    "position": null,
-   "last_time": 1797687900000,
-   "last_close": 0.1342
+   "last_time": 1797703200000,
+   "last_close": 0.1326
   },
   "LTCUSDT": {
    "position": null,
-   "last_time": 1797687900000,
-   "last_close": 43.33
+   "last_time": 1797703200000,
+   "last_close": 43.09
   },
   "LINKUSDT": {
    "position": null,
-   "last_time": 1797687900000,
-   "last_close": 8.02
+   "last_time": 1797703200000,
+   "last_close": 7.883
   },
   "AVAXUSDT": {
-   "position": {
-    "side": "long",
-    "entry_time": 1797604200000,
-    "entry_price": 5.959,
-    "stop": 5.828979995692208,
-    "qty": 7.677128196793968,
-    "risk": 1.224424825239049
-   },
-   "last_time": 1797687900000,
-   "last_close": 6.156
+   "position": null,
+   "last_time": 1797703200000,
+   "last_close": 6.077
   },
   "NEARUSDT": {
    "position": null,
-   "last_time": 1797687900000,
-   "last_close": 2.386
+   "last_time": 1797703200000,
+   "last_close": 2.356
   }
  },
  "day": "2026-12-19",
  "day_start_equity": 71.40136195109883,
  "halted": false,
  "halt_count": 13,
- "last_run": 1797688890231,
+ "last_run": 1797704878387,
  "started": 1793832342607,
  "skip_count": 59
 }
