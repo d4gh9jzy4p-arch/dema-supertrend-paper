@@ -32,3 +32,6 @@ time,symbol,side,reason
 2026-12-14 03:30Z,DOGEUSDT,long,daily loss limit already hit today
 2026-12-20 14:00Z,BTCUSDT,short,daily loss limit already hit today
 2026-12-20 14:00Z,DOGEUSDT,short,daily loss limit already hit today
+2026-12-22 10:30Z,DOGEUSDT,long,daily loss limit already hit today
+2026-12-22 13:00Z,DOGEUSDT,short,daily loss limit already hit today
+2026-12-22 14:00Z,BTCUSDT,long,daily loss limit already hit today
