@@ -63,3 +63,6 @@ time,symbol,side,reason
 2026-12-24 18:15Z,NEARUSDT,short,total risk cap (12%) reached
 2026-12-24 22:15Z,BTCUSDT,long,total risk cap (12%) reached
 2026-12-24 23:00Z,XRPUSDT,long,daily loss limit already hit today
+2026-12-30 22:00Z,LTCUSDT,long,total risk cap (12%) reached
+2026-12-30 22:00Z,SOLUSDT,long,total risk cap (12%) reached
+2026-12-30 22:00Z,XRPUSDT,long,total risk cap (12%) reached
