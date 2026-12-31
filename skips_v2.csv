@@ -66,3 +66,4 @@ time,symbol,side,reason
 2026-12-30 22:00Z,LTCUSDT,long,total risk cap (12%) reached
 2026-12-30 22:00Z,SOLUSDT,long,total risk cap (12%) reached
 2026-12-30 22:00Z,XRPUSDT,long,total risk cap (12%) reached
+2026-12-31 15:00Z,ADAUSDT,short,daily loss limit already hit today
